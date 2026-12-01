@@ -154,28 +154,30 @@ Technologies, tools, and concepts I work with and explore.
 
 ---
 
-<!-- ==================== GITHUB ANALYTICS ==================== -->
+
+
+<!-- ================= GITHUB ANALYTICS ================= -->
 
 ## 📊 GitHub Analytics
 
-A live overview of my GitHub activity and development statistics.
-
 <div align="center">
 
-### ⚡ GitHub Statistics
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=montasirshihan&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github" alt="Montasir's GitHub statistics"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=montasirshihan&layout=compact&theme=midnight-purple&hide_border=true" alt="Most used programming languages"/>
-
-<br/><br/>
-
-### 🔥 Contribution Streak
-
-<img width="65%" src="https://streak-stats.demolab.com?user=montasirshihan&theme=tokyonight&hide_border=true&ring=A970FF&fire=8A2BE2&currStreakLabel=A970FF" alt="GitHub contribution streak"/>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="./assets/cards.dark.svg"
+  />
+  <img
+    src="./assets/cards.light.svg"
+    alt="Montasir's GitHub Analytics"
+    width="100%"
+  />
+</picture>
 
 </div>
 
 ---
+
 
 ## 📈 Contribution Activity
 
